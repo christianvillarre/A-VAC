@@ -224,6 +224,7 @@
 
    
 </section>
+<script src="/hero-motion.js"></script>
 
 
 <section class="av-section av-services" id="services" aria-labelledby="services-title">
@@ -251,7 +252,11 @@
   <form class="av-form" id="requestForm" method="post" autocomplete="on" name="alternate-service-request" data-netlify="true" data-netlify-recaptcha="true" netlify-honeypot="bot-field">
 <input type="hidden" name="form-name" value="alternate-service-request">
 <p hidden><label>Leave this field empty: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
-   <h3>Request service</h3><p class="av-form-note">Just your name and phone are required.</p>
+   <div class="av-form-heading">
+     <img class="av-form-logo" src="/images/logo2.png" width="1986" height="643" alt="A-VAC Septic">
+     <h3>Request service</h3>
+     <p class="av-form-note">Fill out form below to schedule your service.</p>
+   </div>
    <div class="av-fields"><label>Your name <span aria-hidden="true">*</span><input name="name" autocomplete="name" required maxlength="100" placeholder="Full name"></label><label>Phone number <span aria-hidden="true">*</span><input name="phone" type="tel" autocomplete="tel" required maxlength="30" pattern="[+0-9 .\(\)\-]{7,30}" title="Enter a phone number with at least 7 characters, using numbers and standard phone punctuation." placeholder="(832) 555-0123"></label></div>
    <label>What can we help with?<select name="service" id="requestedService"><option>Not sure — help me choose</option><option>Septic pumping &amp; cleaning</option><option>Backup / urgent service</option></select></label>
    <label>City or ZIP code <span class="av-optional">(optional)</span><input name="location" autocomplete="address-level2" maxlength="120" placeholder="Where do you need service?"></label>
@@ -615,7 +620,6 @@
   <!-- GSAP -->
   <script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
   <script src="https://unpkg.com/gsap@3/dist/ScrollTrigger.min.js"></script>
-  <script src="/hero-motion.js"></script>
 
   <script src="navbar.js"></script>
 

@@ -1,5 +1,42 @@
+body > .site-header {
+  --nav-bg: #0d2540;
+  background: var(--nav-bg);
+}
+
+body > .site-header .dropdown { background: var(--nav-bg); }
+
+@media (min-width: 769px) {
+  body > .site-header .navbar-inner {
+    width: 100%;
+    padding-inline: clamp(20px, 3vw, 48px);
+  }
+}
+
 .section-hero {
   background: linear-gradient(180deg, #d7edf4 0%, #b9ddeb 52%, #4b92ba 100%);
 }
 
 .section-hero .hero-sun { z-index: -1; }
+
+.section-hero::after {
+  animation: hero-fade-in 2.8s ease-in-out .18s backwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .section-hero .hero-media {
+    animation: hero-fade-in 2s ease-in-out;
+  }
+
+  .section-hero .hero-sun img {
+    animation: hero-fade-in 2.6s ease-in-out .18s backwards;
+  }
+
+  .section-hero .hero-col--art {
+    animation: hero-fade-in 2.4s ease-in-out .5s backwards;
+  }
+}
+
+@keyframes hero-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
