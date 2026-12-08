@@ -471,25 +471,8 @@ html { scroll-padding-top:120px; }
 .av-office { margin-top:2.5rem; border-top:1px solid #43607c; padding-top:1.7rem; font-size:.87rem; line-height:1.8; }
 .av-office strong { color:#fff; display:block; margin-bottom:.5rem; }
 .av-office p+p { margin-top:.7rem; }
-.av-form { background:#fff; color:var(--av-ink); padding:clamp(1.4rem,3vw,2.5rem); border-radius:18px; box-shadow:0 20px 60px #00132733; }
-.av-form h3 { color:var(--av-ink); }
-.av-form-note { font-size:.875rem; color:#51677a; margin:.5rem 0 1.7rem; }
-.av-form label { display:block; font-size:.83rem; font-weight:500; margin-bottom:1.2rem; }
-.av-fields { display:grid; grid-template-columns:1fr 1fr; gap:1rem; }
-.av-form input,.av-form textarea { display:block; width:100%; min-width:0; font:inherit; font-size:1rem; line-height:1.4; color:#173a53; border:1px solid #a8bac7; border-radius:7px; background:#fff; padding:.85rem .8rem; margin-top:.45rem; }
-.av-form textarea { resize:vertical; }
-.av-form input::placeholder,.av-form textarea::placeholder { color:#627487; opacity:1; }
-.av-button { display:flex; width:100%; justify-content:space-between; align-items:center; border:0; border-radius:7px; padding:1rem 1.2rem; background:var(--av-red); color:#fff; font:inherit; font-size:.95rem; font-weight:600; cursor:pointer; }
-.av-button:hover { background:#c91d25; }
-.av-arrow-link { display:inline-flex; align-items:center; gap:.55em; }
-.av-arrow-link::after { content:""; display:inline-block; flex:none; width:1em; height:1em; background:currentColor; -webkit-mask:url('/images/arrow-right.svg') center/contain no-repeat; mask:url('/images/arrow-right.svg') center/contain no-repeat; transition:transform .25s ease; }
-.av-arrow-link:hover::after { transform:translateX(3px); }
 .av-card-body>.av-arrow-link,.av-button.av-arrow-link { justify-content:space-between; }
 .hero-card__title.av-arrow-link { display:flex; }
-.av-small { font-size:.875rem; line-height:1.7; }
-.av-form .av-small { margin-top:1rem; color:#526679; }
-.av-small a,.av-areas p a,.av-questions a { text-decoration:underline; text-underline-offset:3px; }
-.av-status { background:#edf4f7; border-left:3px solid #2376aa; padding:1rem; font-size:.875rem; margin-top:1.2rem; }
 .section-about { background:#05284d; padding:clamp(3rem,7vw,6rem) var(--section-pad-x); color:#d5e1eb; }
 .about-inner { width:100%; margin:auto; display:flex; flex-direction:column; gap:3rem; }
 .about-media { width:100%; border-radius:18px; overflow:hidden; }
@@ -560,7 +543,6 @@ html { scroll-padding-top:120px; }
 @media(max-width:540px) {
  .av-card { display:flex; }
  .av-card>img { height:190px; min-height:0; }
- .av-fields { grid-template-columns:1fr; gap:0; }
  .av-service-links { flex-direction:column; }
 
 }

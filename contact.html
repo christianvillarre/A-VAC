@@ -12,7 +12,6 @@
   <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&family=Lexend:wght@100..900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/header.css">
   <link rel="stylesheet" href="/services.css">
-  <link rel="stylesheet" href="/contact.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -24,6 +23,8 @@
   }
   </script>
   <link rel="stylesheet" href="/site-shell.css">
+  <link rel="stylesheet" href="/request-form.css">
+  <link rel="stylesheet" href="/contact.css">
 <!-- Matomo -->
 <script>
   var _paq = window._paq = window._paq || [];
@@ -80,29 +81,34 @@
 
   <main id="main">
     <section class="services-hero contact-hero" aria-labelledby="contact-title"><div class="services-wrap services-hero-grid">
-      <div class="contact-hero-copy"><p class="services-eyebrow">A-VAC Septic · Huffman, Texas</p><h1 id="contact-title">Let's get your septic service started.</h1><p class="services-lead">Share your contact information, address, and a brief description of what you need. We’ll discuss the work, pricing, and availability with you.</p><div class="contact-note"><strong>Backup or overflow?</strong><p>Call to check the next available service time. If wastewater is backing up, avoid using water until you can speak with a professional.</p><a href="tel:+18323182256">Call (832) 318-2256 ↗</a></div></div>
-      <form class="contact-form" id="contactForm" method="post" autocomplete="on" aria-labelledby="request-title" name="contact-service-request" data-netlify="true" data-netlify-recaptcha="true" netlify-honeypot="bot-field">
+      <div class="contact-hero-copy"><h1 id="contact-title">Let's get your septic service started.</h1><p class="services-lead">Share your contact information, address, and a brief description of what you need. We’ll discuss the work, pricing, and availability with you.</p><div class="contact-note"><strong>Backup or overflow?</strong><p>Call to check the next available service time. If wastewater is backing up, avoid using water until you can speak with a professional.</p><a href="tel:+18323182256">Call (832) 318-2256 ↗</a></div></div>
+      <form class="av-form" id="contactForm" method="post" autocomplete="on" aria-labelledby="request-title" name="contact-service-request" data-netlify="true" data-netlify-recaptcha="true" netlify-honeypot="bot-field">
 <input type="hidden" name="form-name" value="contact-service-request">
 <p hidden><label>Leave this field empty: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
-        <div class="contact-form-heading"><p class="services-eyebrow">Request service</p><h2 id="request-title">Tell us what you need.</h2><p>Complete the form to send your service request.</p></div>
-        <div class="contact-form-row"><label>Your name <span aria-hidden="true">*</span><input name="name" autocomplete="name" required maxlength="100" placeholder="Full name"></label><label>Phone number <span aria-hidden="true">*</span><input name="phone" type="tel" autocomplete="tel" required maxlength="30" pattern="[+0-9 .\(\)\-]{7,30}" title="Enter a phone number with at least 7 characters, using numbers and standard phone punctuation." placeholder="(832) 555-0123"></label></div>
+        <div class="av-form-heading">
+          <img class="av-form-logo" src="/images/logo2.png" width="1986" height="643" alt="A-VAC Septic">
+          <h2 id="request-title">Request service</h2>
+          <p class="av-form-note">Fill out form below to schedule your service.</p>
+        </div>
+        <div class="av-fields"><label>Your name <span aria-hidden="true">*</span><input name="name" autocomplete="name" required maxlength="100" placeholder="Full name"></label><label>Phone number <span aria-hidden="true">*</span><input name="phone" type="tel" autocomplete="tel" required maxlength="30" pattern="[+0-9 .\(\)\-]{7,30}" title="Enter a phone number with at least 7 characters, using numbers and standard phone punctuation." placeholder="(832) 555-0123"></label></div>
         <label>Email <span aria-hidden="true">*</span><input name="email" type="email" autocomplete="email" required maxlength="160" placeholder="you@example.com"></label>
         <label>Address <span aria-hidden="true">*</span><input name="address" autocomplete="street-address" required maxlength="200" placeholder="Street address, city, and ZIP code"></label>
         <label>Description <span aria-hidden="true">*</span><textarea name="description" id="serviceDescription" rows="4" required maxlength="1500" placeholder="Tell us what service you need or what’s happening…"></textarea></label>
         <div data-netlify-recaptcha="true"></div>
-<button class="services-button" type="submit">Send service request <span aria-hidden="true">↗</span></button>
-        <p class="contact-disclosure">Your details are used to respond to your inquiry. <a href="https://www.avacseptic.com/privacy-policy">Privacy policy</a>.</p>
-        <p id="contactStatus" class="contact-status" role="status" hidden></p>
+<button class="av-button av-arrow-link" type="submit">Send service request</button>
+        <p class="av-small">Complete the CAPTCHA and send your request securely. Prefer to talk? <a href="tel:+18323182256">Call us</a>.</p>
+        <p class="av-small">Your details are used to respond to your inquiry. <a href="https://www.avacseptic.com/privacy-policy">Privacy policy</a>.</p>
+        <p id="contactStatus" class="av-status" role="status" hidden></p>
         <noscript><p>Email <a href="mailto:info@avacseptic.com">info@avacseptic.com</a> or call (832) 318-2256 to request service.</p></noscript>
       </form>
     </div></section>
 
     <section class="services-section contact-request" id="contact-details" aria-labelledby="direct-title"><div class="services-wrap contact-request-grid">
-      <div class="contact-request-copy"><p class="services-eyebrow">Reach us directly</p><h2 id="direct-title">Prefer to talk?</h2><p>Call or email us with questions about a service or your property.</p></div>
+      <div class="contact-request-copy"><h2 id="direct-title">Prefer to talk?</h2><p>Call or email us with questions about a service or your property.</p></div>
       <aside class="contact-direct" aria-label="Contact details"><a class="contact-direct-phone" href="tel:+18323182256">(832) 318-2256 <span aria-hidden="true">↗</span></a><a href="mailto:info@avacseptic.com">info@avacseptic.com</a><div class="contact-direct-rule"></div><p><strong>Office hours</strong><br>Monday–Friday, 8 AM–6 PM<br>Weekend calls and appointments by request.</p><p><strong>Local office</strong><br><a href="https://maps.google.com/?q=25727+Lakewater+Huffman+TX+77336" target="_blank" rel="noopener">25727 Lakewater<br>Huffman, TX 77336</a></p></aside>
     </div></section>
 
-    <section class="services-section contact-area" aria-labelledby="area-title"><div class="services-wrap services-area-grid"><div><p class="services-eyebrow">Service area</p><h2 id="area-title">Based in Huffman. Serving nearby communities.</h2></div><div><p>We serve homes and businesses in Huffman, Crosby, Atascocita, Kingwood, and nearby Northeast Houston communities. Outside these areas? Call to confirm service at your address.</p><a href="/services.html">Explore our services ↗</a></div></div></section>
+    <section class="services-section contact-area" aria-labelledby="area-title"><div class="services-wrap services-area-grid"><div><h2 id="area-title">Based in Huffman. Serving nearby communities.</h2></div><div><p>We serve homes and businesses in Huffman, Crosby, Atascocita, Kingwood, and nearby Northeast Houston communities. Outside these areas? Call to confirm service at your address.</p><a href="/services.html">Explore our services ↗</a></div></div></section>
   </main>
   <!-- shared:footer:start -->
 <footer class="site-footer">
